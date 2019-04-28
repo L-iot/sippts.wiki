@@ -5,9 +5,9 @@ Features
 
 Sipcrack allows us to:
 
-    Test remotely a list of users and passwords using REGISTER method.
+    Remotely test  a list of users and passwords using REGISTER method.
     Test users and passwords on a network range.
-    Use a prefix for extensions range (maybe user and extension is not the same).
+    Use a prefix for extensions range (in case the  user and extension are not the same).
     Connect over UDP or TCP protocol.
     Try UDP and TCP at the same time.
     Resume a previous session.
